@@ -17,12 +17,6 @@ And then execute:
 $ bundle
 ```
 
-Or install it yourself as:
-
-```bash
-$ gem install scim_rails
-```
-
 Generate the config file with:
 
 ```bash
