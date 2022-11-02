@@ -67,7 +67,7 @@ All responses will be sent with a `Content-Type` of `application/scim+json`.
 
 #### Authentication
 
-This gem supports both basic and OAuth bearer authentication.
+The original gem claims to support both basic and OAuth bearer authentication. But I've only been able to successfully use the Basic Auth method 
 
 ##### Basic Auth
 ###### Username
@@ -96,25 +96,7 @@ $ curl -X GET 'http://username:password@localhost:3000/scim/v2/Users'
 
 ##### OAuth Bearer
 
-###### Signing Algorithm
-In the config settings, ensure you set `signing_algorithm` to a valid JWT signing algorithm, e.g "HS256". Defaults to `"none"` when not set.
-
-###### Signing Secret
-In the config settings, ensure you set `signing_secret` to a secret key that will be used to encode and decode tokens. Defaults to `nil` when not set.
-
-If you have already generated the `api_token` in the "Basic Auth" section, then use that as your bearer token and ignore the steps below:
-```ruby
-token = ScimRails::Encoder.encode(company)
-# use the token as bearer token for requests
-company.api_token = token #required
-company.save! # don't forget to persist the company record
-```
-
-##### Sample Request
-
-```bash
-$ curl -H 'Authorization: Bearer xxxxxxx.xxxxxx' -X GET 'http://localhost:3000/scim/v2/Users'
-```
+If you wish to further delve into this method please explore the original guide: https://github.com/lessonly/scim_rails
 
 ### List
 
