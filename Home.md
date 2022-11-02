@@ -29,7 +29,7 @@ The config file will be located at:
 config/initializers/scim_rails_config.rb
 ```
 
-Please update the config file with the models and attributes of your app.
+Please update the config file with the models and attributes of your app. [See example](https://github.com/Hendrick/hendrick-atlas-v2/blob/main/config/initializers/scim_rails_config.rb)
 
 Mount the gem in your routes file:
 
