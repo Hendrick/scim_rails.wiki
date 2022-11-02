@@ -79,7 +79,7 @@ end
 
 
 
-Create a company and associate users with that company
+Create a company and associate users with that company. I'd recommend making a migration for this.
 
 ```
 def change
