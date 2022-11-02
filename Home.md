@@ -57,6 +57,42 @@ https://www.example.com/scim/v2/Users
 https://example.com/example/scim/v2/Users
 ```
 
+Generate a migration that creates a company table and adds a foreign key referencing company to users
+
+
+```
+def change
+
+  create_table :companies do |t|
+    t.string :name
+    t.string :subdomain
+    t.string :api_token
+
+    t.timestamps
+  end
+    
+  add_reference :users, :company, foreign_key: true
+end
+```
+
+
+
+
+
+Create a company and associate users with that company
+
+```
+def change
+  company = Company.create!(
+    name: "Hendrick Automotive Group",
+    subdomain: "hendrick",
+    api_token: SecureRandom.hex(10)
+  )
+  User.update_all(company_id: company.id)
+end
+```
+
+
 ## Usage
 
 #### Content-Type
