@@ -75,6 +75,15 @@ def change
 end
 ```
 
+Add a company model
+
+```
+class Company < ApplicationRecord
+  has_many :users
+end
+
+
+```
 
 
 
@@ -91,6 +100,8 @@ def change
   User.update_all(company_id: company.id)
 end
 ```
+
+
 
 
 ## Usage
