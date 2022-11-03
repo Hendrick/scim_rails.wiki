@@ -31,7 +31,12 @@ config/initializers/scim_rails_config.rb
 
 Please update the config file with the models and attributes of your app. [See example](https://github.com/Hendrick/hendrick-atlas-v2/blob/main/config/initializers/scim_rails_config.rb)
 
-Mount the gem in your routes file:
+Remove this line from configuration unless there is an active method is defined in Users model 
+
+
+Mount the gem in your routes file :
+
+
 
 ```ruby
 Application.routes.draw do
