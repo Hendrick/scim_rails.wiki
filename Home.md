@@ -31,7 +31,9 @@ config/initializers/scim_rails_config.rb
 
 Please update the config file with the models and attributes of your app. [See example](https://github.com/Hendrick/hendrick-atlas-v2/blob/main/config/initializers/scim_rails_config.rb)
 
-Remove this line from configuration unless there is an active method is defined in Users model 
+Remove the following line from configuration  config.user_schema block unless there is an active method is defined in Users model. [Similar to atlas](https://github.com/Hendrick/hendrick-atlas-v2/blob/main/app/models/user.rb#L14-L34). 
+
+`    active: :active?`
 
 
 Mount the gem in your routes file :
