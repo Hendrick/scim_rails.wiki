@@ -107,7 +107,9 @@ def change
 end
 ```
 
+Run the app locally and ensure that the following command work with the correct username and passowrd
 
+`$ curl -X GET 'http://username:password@localhost:3000/scim/v2/Users'`
 
 
 ## Usage
